@@ -1,0 +1,17 @@
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\bin\Debug\net9.0\TechnicalExamination.Application.deps.json
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\bin\Debug\net9.0\TechnicalExamination.Application.dll
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\bin\Debug\net9.0\TechnicalExamination.Application.pdb
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\bin\Debug\net9.0\TechnicalExamination.Domain.dll
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\bin\Debug\net9.0\TechnicalExamination.Repository.dll
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\bin\Debug\net9.0\TechnicalExamination.Repository.pdb
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\bin\Debug\net9.0\TechnicalExamination.Domain.pdb
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\TechnicalExamination.Application.csproj.AssemblyReference.cache
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\TechnicalExamination.Application.GeneratedMSBuildEditorConfig.editorconfig
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\TechnicalExamination.Application.AssemblyInfoInputs.cache
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\TechnicalExamination.Application.AssemblyInfo.cs
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\TechnicalExamination.Application.csproj.CoreCompileInputs.cache
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\Technica.1ED6B64D.Up2Date
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\TechnicalExamination.Application.dll
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\refint\TechnicalExamination.Application.dll
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\TechnicalExamination.Application.pdb
+A:\programing\first1M\Karamozz\TechnicalExamination\TechnicalExamination.Application\obj\Debug\net9.0\ref\TechnicalExamination.Application.dll

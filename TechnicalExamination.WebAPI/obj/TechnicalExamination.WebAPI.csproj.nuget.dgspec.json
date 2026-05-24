@@ -1,0 +1,289 @@
+{
+  "format": 1,
+  "restore": {
+    "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.WebAPI\\TechnicalExamination.WebAPI.csproj": {}
+  },
+  "projects": {
+    "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Application\\TechnicalExamination.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Application\\TechnicalExamination.Application.csproj",
+        "projectName": "TechnicalExamination.Application",
+        "projectPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Application\\TechnicalExamination.Application.csproj",
+        "packagesPath": "C:\\Users\\hosei\\.nuget\\packages\\",
+        "outputPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\hosei\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.devneeds.ir/repository/nuget/index.json": {},
+          "https://package-mirror.liara.ir/repository/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Repository\\TechnicalExamination.Repository.csproj": {
+                "projectPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Repository\\TechnicalExamination.Repository.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Domain\\TechnicalExamination.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Domain\\TechnicalExamination.Domain.csproj",
+        "projectName": "TechnicalExamination.Domain",
+        "projectPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Domain\\TechnicalExamination.Domain.csproj",
+        "packagesPath": "C:\\Users\\hosei\\.nuget\\packages\\",
+        "outputPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\hosei\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.devneeds.ir/repository/nuget/index.json": {},
+          "https://package-mirror.liara.ir/repository/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Repository\\TechnicalExamination.Repository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Repository\\TechnicalExamination.Repository.csproj",
+        "projectName": "TechnicalExamination.Repository",
+        "projectPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Repository\\TechnicalExamination.Repository.csproj",
+        "packagesPath": "C:\\Users\\hosei\\.nuget\\packages\\",
+        "outputPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Repository\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\hosei\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.devneeds.ir/repository/nuget/index.json": {},
+          "https://package-mirror.liara.ir/repository/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Domain\\TechnicalExamination.Domain.csproj": {
+                "projectPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Domain\\TechnicalExamination.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.16, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.16, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.16, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.WebAPI\\TechnicalExamination.WebAPI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.WebAPI\\TechnicalExamination.WebAPI.csproj",
+        "projectName": "TechnicalExamination.WebAPI",
+        "projectPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.WebAPI\\TechnicalExamination.WebAPI.csproj",
+        "packagesPath": "C:\\Users\\hosei\\.nuget\\packages\\",
+        "outputPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.WebAPI\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\hosei\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.devneeds.ir/repository/nuget/index.json": {},
+          "https://package-mirror.liara.ir/repository/nuget/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Application\\TechnicalExamination.Application.csproj": {
+                "projectPath": "A:\\programing\\first1M\\Karamozz\\TechnicalExamination\\TechnicalExamination.Application\\TechnicalExamination.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
